@@ -16,5 +16,7 @@ Electrical Engineering student at **Texas State University**, concentrating in *
 
 🏆 **Textron Aviation Datathon 2026**: team of 4 that analyzed 134k customer accounts to plan a demo tour for the Beechcraft Denali.
 
+🇯🇵 [**Engineering study abroad in Japan**](https://github.com/DSTX28/japan-study-abroad) (Summer 2026): technical tours of KEK, JAXA and Mazda, plus a report on how culture shapes technology.
+
 **Tools:** Python (NumPy, SciPy, pandas, scikit-learn) · C/C++ · ARM assembly · Raspberry Pi (I²C, PWM, interrupts) · MATLAB · LTspice · KiCad · SystemVerilog · SolidWorks (certified) ·
 oscilloscopes, DMMs, bench supplies
