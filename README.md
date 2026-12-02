@@ -14,7 +14,7 @@ Electrical Engineering student at **Texas State University**, concentrating in *
 | 📶 [**Band-pass filter**](https://github.com/DSTX28/Univ-Projects/tree/main/bandpass-filter-design) | Measured response → fitted transfer function → LTspice replacement circuit |
 | 🔌 [**Microprocessors: Raspberry Pi labs**](https://github.com/DSTX28/microprocessors-raspberry-pi) | ARM assembly, GPIO, I²C ADC/DAC, LCD with interrupts, a stopwatch state machine and PWM motor control. CI compiles every lab and runs the assembly under QEMU |
 
-🏆 **OSU × Textron Aviation Datathon 2026**: team of 4 that analyzed 134k customer accounts to plan a demo tour for the Beechcraft Denali.
+🏆 **Textron Aviation Datathon 2026**: team of 4 that analyzed 134k customer accounts to plan a demo tour for the Beechcraft Denali.
 
 **Tools:** Python (NumPy, SciPy, pandas, scikit-learn) · C/C++ · ARM assembly · Raspberry Pi (I²C, PWM, interrupts) · MATLAB · LTspice · KiCad · SystemVerilog · SolidWorks (certified) ·
 oscilloscopes, DMMs, bench supplies
